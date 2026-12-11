@@ -11,7 +11,6 @@ AI Agent 产品开发者，专注 Agent 产品与工具链，正在打造本地�
 目前主要聚焦于以下方向：
 
 - AI Agent 产品的前端渲染与交互：对话工作区、工具卡片、审批流程
-- 本地优先、可审查的个人智能系统
 - Agent 与内容生产的结合：由 Agent 运营的博客、AI 视频创作
 - MCP 与 Agent 运行时的工程化
 
@@ -50,9 +49,6 @@ AI Agent 产品开发者，专注 Agent 产品与工具链，正在打造本地�
 
 ### [Galley](https://github.com/codexiaoke/galley)
 由 Agent 运营、站长把关的个人博客系统。自带 MCP 端点，能把文章生成带旁白的 4K 视频。
-
-### [Telos](https://github.com/codexiaoke/telos)
-本地优先、持续存在、可审查的个人智能系统：长期记忆、多模态理解、可审计的操作与可替换的 Agent 运行时。
 
 ---
 
