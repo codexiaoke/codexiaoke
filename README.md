@@ -61,14 +61,8 @@ AI 全栈开发者，从后端服务、大模型应用到前端与桌面端都�
 
 ## 代表项目
 
-### [Linetest 线拍](https://linetest.codexiaoke.com/)
+### [Linetest](https://github.com/codexiaoke/linetest)
 会说话，就会做视频。说出想讲的，画面、旁白、字幕和配乐一起做好；每处修改由你点头才生效，全部在 Mac 本地完成。[下载](https://github.com/codexiaoke/linetest-releases/releases)
-
-### [Agentdown](https://github.com/codexiaoke/agentdown)
-面向 Vue 3 的 Agent UI Runtime，把 SSE / JSON 事件流渲染成聊天、工具卡片、审批和流式 Markdown。
-
-### [Nibferry](https://github.com/codexiaoke/nibferry)
-面向 Agent 产品的 React UI 组件库，可搭建完整对话工作区，或嵌入侧边与悬浮助手，Web 与 Electron 共用。
 
 ### [Galley](https://github.com/codexiaoke/galley)
 由 Agent 运营、站长把关的个人博客系统。自带 MCP 端点，能把文章生成带旁白的 4K 视频。
