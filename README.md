@@ -1,21 +1,48 @@
 # 小柯 Xiaoke
 
-AI 全栈开发者，从后端服务、大模型应用到前端与桌面端都能独立完成，正在打造本地优先的 AI 视频创作工具 Linetest。
+**AI 全栈开发者** · [个人网站](https://codexiaoke.com/) · [技术博客](https://codexiaoke.com/blog) · [English](https://github.com/codexiaoke/codexiaoke/blob/main/README.en.md)
 
----
+我做 AI 创作工具，自己写后端服务、编排 Agent，也做网页和桌面客户端。
 
-## 关于我
+做视频剪辑软件时，我特别在意用户说的第二句话。第一句是「帮我做一条科普片」，第二句可能是「刚才讲正午的那几秒，加一个滑向灯塔的光点」。软件得知道你指的是哪几秒，也得把其他地方原样留着。
 
-我是一名 AI 全栈开发者，更在意「软件真正用起来顺不顺手」，习惯把复杂的技术细节藏在清晰、克制的界面后面。
+## [Linetest](https://github.com/codexiaoke/linetest) · 用自然语言剪视频
 
-目前主要聚焦于以下方向：
+在时间轴上选中一段，告诉 AI 导演想怎么改。改动能直接预览，也能逐条撤销。支持 macOS 和 Windows。
 
-- 大模型应用开发：基于 LangChain / LangGraph 的 Agent 编排、RAG 检索增强与工具调用
-- AI 后端服务：用 Java / Spring Boot、Python / FastAPI 构建模型接入与业务系统集成
-- Agent 产品的前端与交互：对话工作区、工具卡片、审批流程与流式渲染
-- Agent 与内容生产的结合：由 Agent 运营的博客、AI 视频创作
+<p>
+  <a href="https://github.com/codexiaoke/linetest"><img width="49%" src="https://raw.githubusercontent.com/codexiaoke/linetest/1624ac6240b24d4c306d67e543f942b5e78736cd/.github/assets/workbench.jpg" alt="Linetest 工作台，时间轴选中了科普片里讲正午的一段"></a>
+  <a href="https://linetest.codexiaoke.com/#showcase"><img width="49%" src="https://raw.githubusercontent.com/codexiaoke/linetest/1624ac6240b24d4c306d67e543f942b5e78736cd/.github/assets/showcase/sky-blue.jpg" alt="《为什么天空是蓝的，夕阳却是红的》中的灯塔与落日，点击查看成片"></a>
+</p>
 
----
+[看成片](https://linetest.codexiaoke.com/#showcase) · [下载桌面端](https://github.com/codexiaoke/linetest/releases/latest) · [本地语音识别](https://github.com/codexiaoke/linetest-asr-mcp)
+
+## 从剧本到镜头
+
+在示例短剧《最后一锅豆浆》里，女儿悄悄买下了母亲要转让的早餐铺。我用这个故事演示另外两款工具。
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><a href="https://github.com/codexiaoke/NarrativeOS"><strong>NarrativeOS</strong></a></p>
+      <p><a href="https://github.com/codexiaoke/NarrativeOS"><img src="https://raw.githubusercontent.com/codexiaoke/NarrativeOS/b8cb737c74b9ecf2e3c107a382e01cb60898dccc/.github/assets/reading.jpg" alt="《最后一锅豆浆》的分集目录和开场剧本"></a></p>
+      <strong>母亲第几集才知道？</strong>
+      <p>记录每一集里谁知道什么。想让母亲早一集发现秘密，就能顺着人物设定找到要重看的戏。</p>
+    </td>
+    <td width="50%" valign="top">
+      <p><a href="https://github.com/codexiaoke/SceneDock"><strong>SceneDock</strong></a></p>
+      <p><a href="https://github.com/codexiaoke/SceneDock"><img src="https://raw.githubusercontent.com/codexiaoke/SceneDock/a990dfbe97ed3342ca27f4cf69d6e158f630074f/.github/assets/canvas.jpg" alt="映台画布上，早餐铺内外景、人物图和剧情便签连到一个镜头方案"></a></p>
+      <strong>怎么拍出她的犹豫？</strong>
+      <p>把人物和场景放上画布，保留原镜头，再试一版。车刹住了，她握着拉杆的手指一根根松开。</p>
+    </td>
+  </tr>
+</table>
+
+## 其他开源项目
+
+- [Galley](https://github.com/codexiaoke/galley) · 让 Agent 查阅站内资料、撰写博客，默认由站长审稿发布。文章也能直接切换成幻灯片。
+- [Tasteprint](https://github.com/codexiaoke/tasteprint) · 从喜欢的界面里提炼排版、配色和间距规则，让编程助手在项目中复用。
+- [Sleeveful](https://github.com/codexiaoke/sleeveful) · macOS 菜单栏工具箱。把 Markdown 文件拖给桌宠兜兜就能读，也可以把文件暂存在它的袖子里。
 
 ## 技术栈
 
@@ -57,22 +84,6 @@ AI 全栈开发者，从后端服务、大模型应用到前端与桌面端都�
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
----
+## 联系我
 
-## 代表项目
-
-### [Linetest](https://github.com/codexiaoke/linetest)
-会说话，就会做视频。说出想讲的，画面、旁白、字幕和配乐一起做好；每处修改由你点头才生效，全部在 Mac 本地完成。[下载](https://github.com/codexiaoke/linetest-releases/releases)
-
-### [Galley](https://github.com/codexiaoke/galley)
-由 Agent 运营、站长把关的个人博客系统。自带 MCP 端点，能把文章生成带旁白的 4K 视频。
-
----
-
-## 站点与联系
-
-- 个人主页：[codexiaoke.com](https://codexiaoke.com/)
-- 技术博客：[codexiaoke.com/blog](https://codexiaoke.com/blog)
-- 掘金：[@codexiaoke](https://juejin.cn/user/1137340004185052)
-- X：[@codexiaoke](https://x.com/codexiaoke)
-- 邮箱：`codexiaoke@126.com`
+[掘金](https://juejin.cn/user/1137340004185052) · [X / @codexiaoke](https://x.com/codexiaoke) · [codexiaoke@126.com](mailto:codexiaoke@126.com)
